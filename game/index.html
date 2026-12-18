@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLASS TABLE — Ember · Tide · Root Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <!-- Rival bar: portrait, life, shield, energy, telegraphed intent -->
+  <header id="rival-bar" class="hero-bar"></header>
+  <div id="rival-hand" class="hand rival-hand" aria-label="Rival hand, face up"></div>
+  <div id="rival-board" class="board" aria-label="Rival board"></div>
+
+  <div id="midline">
+    <div id="suit-legend"></div>
+    <div id="banner"></div>
+    <div id="turn-box"></div>
+  </div>
+
+  <div id="your-board" class="board" aria-label="Your board"></div>
+  <div id="your-hand" class="hand your-hand" aria-label="Your hand"></div>
+  <footer id="your-bar" class="hero-bar"></footer>
+
+  <aside id="log-box"><h3>DUEL LOG</h3><ul id="log"></ul></aside>
+  <div id="fx-layer"></div>
+  <div id="overlay"></div>
+</div>
+<script src="cards.js"></script>
+<script src="engine.js"></script>
+<script src="ai.js"></script>
+<script src="audio.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
